@@ -4,6 +4,10 @@ import { ShowContext } from "./ShowContext";
 const ShowContextProvider = ({ children }) => {
   const [show, setShow] = useState(false);
 
-  return <ShowContext value={{ show, setShow }}>{children}</ShowContext>;
+  return (
+    <ShowContext.Provider value={{ show, setShow }}>
+      {children}
+    </ShowContext.Provider>
+  );
 };
 export default ShowContextProvider;
